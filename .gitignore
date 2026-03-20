@@ -1,0 +1,33 @@
+# Virtual Environment
+venv/
+env/
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Audio files
+*.wav
+*.mp3
+speech.wav
+translated.mp3
+
+# Debug files
+debug.log
+
+# Temporary files
+*.tmp
+*.temp
